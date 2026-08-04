@@ -1,0 +1,6 @@
+{
+  "name": "Entong Store",
+  "description": "Separated Dual-Portal Joki Store Management & Native WhatsApp Chat System with PocketBase Integration",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

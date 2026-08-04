@@ -1,0 +1,96 @@
+{
+  "collections": [
+    {
+      "name": "users",
+      "fields": [
+        { "name": "username", "type": "string" },
+        { "name": "name", "type": "string" },
+        { "name": "email", "type": "string" },
+        { "name": "phone", "type": "string" },
+        { "name": "role", "type": "string" },
+        { "name": "avatar", "type": "string", "optional": true },
+        { "name": "created", "type": "string" },
+        { "name": "muted_until", "type": "number", "optional": true }
+      ]
+    },
+    {
+      "name": "orders",
+      "fields": [
+        { "name": "customer_id", "type": "string" },
+        { "name": "customer_name", "type": "string" },
+        { "name": "customer_phone", "type": "string" },
+        { "name": "game_name", "type": "string" },
+        { "name": "package_name", "type": "string" },
+        { "name": "price", "type": "number" },
+        { "name": "status", "type": "string" },
+        { "name": "game_username", "type": "string" },
+        { "name": "game_password", "type": "string", "optional": true },
+        { "name": "login_method", "type": "string", "optional": true },
+        { "name": "note", "type": "string", "optional": true },
+        { "name": "payment_method", "type": "string", "optional": true },
+        { "name": "payment_proof", "type": "string", "optional": true },
+        { "name": "worker_id", "type": "string", "optional": true },
+        { "name": "worker_name", "type": "string", "optional": true },
+        { "name": "cloud_number", "type": "string", "optional": true },
+        { "name": "created", "type": "string" },
+        { "name": "updated", "type": "string" }
+      ]
+    },
+    {
+      "name": "chats",
+      "fields": [
+        { "name": "order_id", "type": "string" },
+        { "name": "sender_id", "type": "string" },
+        { "name": "sender_name", "type": "string" },
+        { "name": "sender_role", "type": "string" },
+        { "name": "message", "type": "string" },
+        { "name": "is_read", "type": "boolean" },
+        { "name": "created", "type": "string" },
+        { "name": "media_url", "type": "string", "optional": true },
+        { "name": "media_type", "type": "string", "optional": true }
+      ]
+    },
+    {
+      "name": "items",
+      "fields": [
+        { "name": "game_name", "type": "string" },
+        { "name": "package_name", "type": "string" },
+        { "name": "category", "type": "string" },
+        { "name": "price", "type": "number" },
+        { "name": "description", "type": "string" },
+        { "name": "estimated_time", "type": "string" }
+      ]
+    },
+    {
+      "name": "quickReplies",
+      "fields": [
+        { "name": "shortcut", "type": "string" },
+        { "name": "title", "type": "string" },
+        { "name": "message", "type": "string" }
+      ]
+    },
+    {
+      "name": "attendance",
+      "fields": [
+        { "name": "staff_id", "type": "string" },
+        { "name": "staff_name", "type": "string" },
+        { "name": "date", "type": "string" },
+        { "name": "check_in", "type": "string" },
+        { "name": "check_out", "type": "string", "optional": true },
+        { "name": "status", "type": "string" },
+        { "name": "notes", "type": "string", "optional": true }
+      ]
+    },
+    {
+      "name": "finance",
+      "fields": [
+        { "name": "type", "type": "string" },
+        { "name": "category", "type": "string" },
+        { "name": "amount", "type": "number" },
+        { "name": "description", "type": "string" },
+        { "name": "date", "type": "string" },
+        { "name": "created_by", "type": "string" }
+      ]
+    }
+  ]
+}
